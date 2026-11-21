@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "scrapped:logic_mechanism"
+    },
+    "title": {
+      "translate": "advancements.scrapped.expanding_machinery.root.title"
+    },
+    "description": {
+      "translate": "advancements.scrapped.expanding_machinery.root.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false,
+    "background": "scrapped:textures/gui/elements/blueprint_background.png"
+  },
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scrapped:logic_mechanism"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_item"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": false
+}

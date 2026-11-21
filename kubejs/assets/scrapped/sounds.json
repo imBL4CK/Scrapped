@@ -30,5 +30,13 @@
   "block.machine_generic_heavy.running": {
     "sounds": ["scrapped:machines/machine_generic_heavy_running"],
     "subtitle": "subtitles.scrapped.machine_generic_heavy.running"
+  },
+  "item.wrench.use": {
+    "sounds": ["scrapped:wrench_get_machine"],
+    "subtitle": "subtitles.scrapped.wrench.use"
+  },
+  "item.wrench.take_block": {
+    "sounds": ["scrapped:wrench_take_block"],
+    "subtitle": "subtitles.scrapped.wrench.take_block"
   }
 }

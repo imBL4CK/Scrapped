@@ -1,0 +1,39 @@
+{
+  "parent": "scrapped:expanding_machinery/root",
+  "display": {
+    "icon": {
+      "id": "scrapped:dynamo_frame"
+    },
+    "title": {
+      "translate": "advancements.scrapped.expanding_machinery.dynamo_frame.title"
+    },
+    "description": {
+      "translate": "advancements.scrapped.expanding_machinery.dynamo_frame.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scrapped:dynamo_frame"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_item"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": false
+}

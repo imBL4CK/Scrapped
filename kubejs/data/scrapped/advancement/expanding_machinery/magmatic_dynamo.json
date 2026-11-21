@@ -1,0 +1,39 @@
+{
+  "parent": "scrapped:expanding_machinery/dynamo_frame",
+  "display": {
+    "icon": {
+      "id": "scrapped:magmatic_dynamo"
+    },
+    "title": {
+      "translate": "advancements.scrapped.expanding_machinery.magmatic_dynamo.title"
+    },
+    "description": {
+      "translate": "advancements.scrapped.expanding_machinery.magmatic_dynamo.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scrapped:magmatic_dynamo"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_item"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": false
+}

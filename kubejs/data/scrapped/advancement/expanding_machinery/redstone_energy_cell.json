@@ -1,0 +1,39 @@
+{
+  "parent": "scrapped:expanding_machinery/root",
+  "display": {
+    "icon": {
+      "id": "scrapped:redstone_energy_cell"
+    },
+    "title": {
+      "translate": "advancements.scrapped.expanding_machinery.redstone_energy_cell.title"
+    },
+    "description": {
+      "translate": "advancements.scrapped.expanding_machinery.redstone_energy_cell.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_item": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "scrapped:redstone_energy_cell"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "get_item"
+    ]
+  ],
+  "rewards": {
+    "experience": 40
+  },
+  "sends_telemetry_event": false
+}

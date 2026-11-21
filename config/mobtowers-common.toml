@@ -6,7 +6,7 @@
 #
 #
 #§7§o(§lPlease reload your world for full effect.)
-applybedchanges = true
+applybedchanges = false
 #§l§nON by default§r
 #
 #ON: The Spire Heart spawns phantoms around it when it's active.
