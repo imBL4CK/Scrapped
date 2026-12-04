@@ -1,3 +1,4 @@
+driver = "INTEGRATED"
 vanilla = true
 burnt = true
 particleRain = true

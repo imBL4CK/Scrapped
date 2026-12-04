@@ -1,6 +1,6 @@
 {
   "fullscreenMode": "OFF",
-  "preferredFullscreenMode": "BORDERLESS",
+  "preferredFullscreenMode": "WINDOWED",
   "useDelayedFullscreen": true,
   "useScaledFramebuffer": true,
   "autoHideDock": false,

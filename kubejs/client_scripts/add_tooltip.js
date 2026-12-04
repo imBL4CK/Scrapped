@@ -5,6 +5,7 @@ ItemEvents.modifyTooltips((e) => {
       "scrapped:steam_dynamo",
       "scrapped:magmatic_dynamo",
       "scrapped:bronze_drum",
+      "scrapped:steel_drum",
       "scrapped:redstone_furnace",
       "scrapped:fluid_encapsulator",
       "scrapped:fractionating_still",
@@ -13,6 +14,7 @@ ItemEvents.modifyTooltips((e) => {
       "scrapped:alchemists_vision",
       "scrapped:rift_staff",
       "scrapped:quartz_sliver",
+      "omni_util:angel_ring"
     ],
     { shift: false },
     (info) => {
@@ -30,6 +32,9 @@ ItemEvents.modifyTooltips((e) => {
   });
   e.modify("scrapped:bronze_drum", { shift: true }, (info) => {
     info.insert(1, Text.translate("info.scrapped.bronze_drum.0"));
+  });
+  e.modify("scrapped:steel_drum", { shift: true }, (info) => {
+    info.insert(1, Text.translate("info.scrapped.steel_drum.0"));
   });
   e.modify("scrapped:fractionating_still", { shift: true }, (info) => {
     info.insert(1, Text.translate("info.scrapped.fractionating_still.0"));
@@ -51,5 +56,8 @@ ItemEvents.modifyTooltips((e) => {
   });
   e.modify("scrapped:quartz_sliver", { shift: true }, (info) => {
     info.insert(1, Text.translate("info.scrapped.quartz_sliver.0"));
+  });
+  e.modify("omni_util:angel_ring", { shift: true }, (info) => {
+    info.insert(1, Text.translate("info.scrapped.angel_ring.0"));
   });
 });

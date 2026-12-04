@@ -1,0 +1,15 @@
+{
+  "type": "create:cutting",
+  "processing_time": 100,
+  "ingredients": [
+    {
+      "tag": "c:crops/flax"
+    }
+  ],
+  "results": [
+    {
+      "id": "farmersdelight:canvas",
+      "count": 1
+    }
+  ]
+}

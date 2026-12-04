@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "tag": "c:raw_blocks/tin"
+    }
+  ],
+  "result": {
+    "id": "scrapped:raw_tin",
+    "count": 9
+  }
+}

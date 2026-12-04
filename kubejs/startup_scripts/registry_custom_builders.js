@@ -23,8 +23,11 @@ StartupEvents.registry('block', (e) => {
 StartupEvents.registry("item", (e) => {
   const $BlockItem = Java.loadClass("net.minecraft.world.item.BlockItem")
   const $ItemProperties = Java.loadClass("net.minecraft.world.item.Item$Properties")
+  const $ShearsItem = Java.loadClass('net.minecraft.world.item.ShearsItem')
+  const $DataComponents = Java.loadClass('net.minecraft.core.component.DataComponents')
 
   e.createCustom("scrapped:cinnabar_cluster", () => new $BlockItem(Block.getBlock("scrapped:cinnabar_cluster"),new $ItemProperties())).tag("c:cinnabar")
   e.createCustom("scrapped:bronze_pile", () => new $BlockItem(Block.getBlock("scrapped:bronze_pile"),new $ItemProperties()))
   e.createCustom("scrapped:silver_pile", () => new $BlockItem(Block.getBlock("scrapped:silver_pile"),new $ItemProperties()))
+  e.createCustom("scrapped:steel_shears", () => new $ShearsItem( new $ItemProperties().durability(641).component($DataComponents.TOOL, $ShearsItem.createToolProperties()))).tag("c:shears")
 })

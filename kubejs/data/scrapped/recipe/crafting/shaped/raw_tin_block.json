@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TTT",
+    "TTT",
+    "TTT"
+  ],
+  "key": {
+    "T": {
+      "tag": "c:raw_materials/tin"
+    }
+  },
+  "result": {
+    "id": "scrapped:raw_tin_block",
+    "count": 1
+  }
+}

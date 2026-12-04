@@ -11,7 +11,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"0"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=1]', "dummy_slot")
     .produceItem("malum:sacred_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -23,7 +23,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"1"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=2]', "dummy_slot")
     .produceItem("malum:wicked_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -35,7 +35,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"2"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=3]', "dummy_slot")
     .produceItem("malum:arcane_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -47,7 +47,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"3"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=4]', "dummy_slot")
     .produceItem("malum:eldritch_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -59,7 +59,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"4"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=5]', "dummy_slot")
     .produceItem("malum:aerial_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -71,7 +71,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"5"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=6]', "dummy_slot")
     .produceItem("malum:infernal_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -83,7 +83,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"6"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=7]', "dummy_slot")
     .produceItem("malum:aqueous_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 
@@ -95,7 +95,7 @@ ServerEvents.recipes((e) => {
     .resetOnError()
     .jei()
     .requireEnergyPerTick(recipeEnergyCost)
-    .requireItem('scrapped:aspect_node[minecraft:block_state={aspect:"7"}]', "dummy_slot")
+    .requireItem('scrapped:aspect_node[minecraft:custom_model_data=8]', "dummy_slot")
     .produceItem("malum:earthen_spirit", "spirit_slot")
     .produceFluid(`${pollutionRate}x scrapped:corruption`)
 });

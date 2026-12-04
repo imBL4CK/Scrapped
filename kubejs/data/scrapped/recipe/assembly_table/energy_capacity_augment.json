@@ -10,15 +10,9 @@
       },
       {
         "ingredient": {
-          "tag": "c:ingots/copper"
+          "tag": "c:ingots/signalum"
         },
-        "count": 1
-      },
-      {
-        "ingredient": {
-          "tag": "c:ingots/lead"
-        },
-        "count": 1
+        "count": 2
       },
       {
         "ingredient": {

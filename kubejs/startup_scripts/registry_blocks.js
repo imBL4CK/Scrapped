@@ -21,6 +21,28 @@ StartupEvents.registry("block", (e) => {
         .resistance(3)
         .mapColor(59)
 
+    e.create("scrapped:raw_tin_block")
+        .tagBoth("minecraft:mineable/pickaxe")
+        .tagBoth("minecraft:needs_iron_stone")
+        .tagBoth("c:raw_blocks")
+        .tagBoth("c:raw_blocks/tin")
+        .requiresTool(true)
+        .soundType("metal")
+        .hardness(5)
+        .resistance(6)
+        .mapColor(56)
+
+    e.create("scrapped:tin_block")
+        .tagBoth("minecraft:mineable/pickaxe")
+        .tagBoth("minecraft:needs_iron_stone")
+        .tagBoth("c:storage_blocks")
+        .tagBoth("c:storage_blocks/tin")
+        .requiresTool(true)
+        .soundType("metal")
+        .hardness(5)
+        .resistance(6)
+        .mapColor(56)
+
     e.create("scrapped:redstone_energy_cell_frame")
         .tagBoth("minecraft:mineable/pickaxe")
         .tagBoth("minecraft:needs_iron_tool")
@@ -66,6 +88,7 @@ StartupEvents.registry("block", (e) => {
     e.create("scrapped:steam_dynamo", "custommachinery:custom_machine");
     e.create("scrapped:magmatic_dynamo", "custommachinery:custom_machine");
     e.create("scrapped:bronze_drum", "custommachinery:custom_machine");
+    e.create("scrapped:steel_drum", "custommachinery:custom_machine");
     e.create("scrapped:disc_engraver", "custommachinery:custom_machine");
     
     e.create("scrapped:machine_frame")

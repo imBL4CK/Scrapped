@@ -7,14 +7,16 @@
     },
     "rendering": {
       "preview_mode": "OUTLINE",
+      "show_obstructed": true,
       "transparent_opacity": 0.25,
       "outline_color": "#FFFFFFFF",
+      "obstructed_color": "#FFFF5555",
       "disable_vanilla_outline": true
     }
   },
   "block_filter": {
     "filtering": {
-      "filter_type": "ALL",
+      "filter_type": "CUSTOM",
       "filter_mode": "WHITELIST",
       "whitelisted_blocks": [],
       "blacklisted_blocks": []

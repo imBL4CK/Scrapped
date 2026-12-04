@@ -16,5 +16,11 @@
     "target": "minecraft:glass",
     "replacement": "#c:plastics",
     "id": "dynamiducts:energy_duct_basic"
+  },
+  {
+    "action": "replace_input",
+    "target": "#c:plates/gold",
+    "replacement": "#c:plates/steel",
+    "id": "create:crafting/kinetics/steam_engine"
   }
 ]

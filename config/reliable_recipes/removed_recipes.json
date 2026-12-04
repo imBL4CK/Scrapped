@@ -26,7 +26,10 @@
       "dynamiducts:energy_duct_superconductor_empty",
       "custommachinery:configuration_card",
       "dynamiducts:tin_ingot_from_iron",
-      "tesseract:tesseract"
+      "tesseract:tesseract",
+      "minecraft:netherite_ingot",
+      "immersiveengineering:crafting/cokebrick",
+      "immersiveengineering:crafting/blastbrick"
     ]
   }
 ]
