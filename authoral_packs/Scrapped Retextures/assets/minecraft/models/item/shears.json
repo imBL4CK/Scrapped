@@ -1,0 +1,6 @@
+{
+	"parent": "scrapped:item/steel_shears",
+	"textures": {
+		"layer0": "minecraft:item/shears"
+	}
+}

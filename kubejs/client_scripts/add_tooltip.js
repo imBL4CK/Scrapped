@@ -14,7 +14,8 @@ ItemEvents.modifyTooltips((e) => {
       "scrapped:alchemists_vision",
       "scrapped:rift_staff",
       "scrapped:quartz_sliver",
-      "omni_util:angel_ring"
+      "omni_util:angel_ring",
+      "supplementaries:lunch_basket"
     ],
     { shift: false },
     (info) => {
@@ -59,5 +60,8 @@ ItemEvents.modifyTooltips((e) => {
   });
   e.modify("omni_util:angel_ring", { shift: true }, (info) => {
     info.insert(1, Text.translate("info.scrapped.angel_ring.0"));
+  });
+  e.modify("supplementaries:lunch_basket", { shift: true }, (info) => {
+    info.insert(1, Text.translate("info.scrapped.lunchbox.0"));
   });
 });

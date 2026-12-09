@@ -3,7 +3,7 @@
   "OVERWORLD_CLOUDS_RENDERED": true,
   "NETHER_CLOUDS_RENDERED": true,
   "END_CLOUDS_RENDERED": true,
-  "lastModificationTime": 1791755849373,
+  "lastModificationTime": 1796751639129,
   "CLOUD_COLOR": [
     {
       "time": 0,
@@ -184,7 +184,7 @@
         "FOG_ENABLED": true,
         "IS_ENABLED": true,
         "LAYER_RENDERED": true,
-        "LAYER_HEIGHT": 256,
+        "LAYER_HEIGHT": 192,
         "MODE": "NORMAL"
       }
     ]

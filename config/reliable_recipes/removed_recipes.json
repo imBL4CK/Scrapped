@@ -29,7 +29,8 @@
       "tesseract:tesseract",
       "minecraft:netherite_ingot",
       "immersiveengineering:crafting/cokebrick",
-      "immersiveengineering:crafting/blastbrick"
+      "immersiveengineering:crafting/blastbrick",
+      "supplementaries:lunch_basket"
     ]
   }
 ]

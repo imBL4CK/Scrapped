@@ -18,6 +18,9 @@
     "advancements.scrapped.expanding_machinery.magmatic_dynamo.title": "Furnace of the earth",
     "advancements.scrapped.expanding_machinery.magmatic_dynamo.description": "Craft a magmatic dynamo and generate energy from hot fluids.",
 
+    "enchantment.phy_nvs.nightvision": "Luminous Lens",
+    "enchantment.phy_nvs.nightvision.desc": "Applies a night vision effect to the spyglass",
+
     "info.scrapped.hold_shift.0": "Hold §eShift§r for Details",
     "info.scrapped.dump_fluid.0": "§ePress§r to dump the fluids from this container.",
     "info.scrapped.dump_energy.0": "§ePress§r to dump the energy from this container.",
@@ -34,6 +37,10 @@
     "info.scrapped.rift_staff.0": "A curious staff that allows §dinteractions with nodes§r.\n\n└ Can collect spirits by §eright-click§r while §aQuartz Slivers§r are in your off-hand \n└ Can break nodes with §eshift-right-click§r.",
     "info.scrapped.quartz_sliver.0": "A quartz piece that can be used as a receptacle for some aspect, §dbecoming a spirit§r. \n\n└ Can collect spirits by §eright-click§r while §aRift Staff§r are in your main-hand",
     "info.scrapped.angel_ring.0": "A mystical ring that grants the wearer the §dability to fly§r.\n\n└ Can be equipped in the §9chest slot§r.\n└ Requires only §a32 RP to fly §e(Modpack change).",
+    "info.scrapped.lunchbox.0": "A portable container for storing food. §dCan hold up to 9 stacks§r.\n\n└ Press §eLeft-Click§r to open or close.\n└ Press §eRight-Click§r to Cycle the food or eat.",
+
+    "index.scrapped.withered_tear_and_hex_sigil.0": "Obtained by killing the Wither boss.",
+    "index.scrapped.quartz_sliver.0": "A quartz piece that can be used as a receptacle for some aspect, becoming a spirit. \n\nCan collect spirits by right-click while Rift Staff are in your main-hand",
 
     "subtitles.techpack.machine_generic.running": "Machine Running",
     "subtitles.techpack.machine_generic_heavy.running": "Heavy Machine Running",

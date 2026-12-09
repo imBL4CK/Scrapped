@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NIN",
+    "I I",
+    "III"
+  ],
+  "key": {
+    "N": {
+      "tag": "c:nuggets/tin"
+    },
+    "I": {
+      "tag": "c:ingots/tin"
+    }
+  },
+  "result": {
+    "id": "supplementaries:lunch_basket",
+    "count": 1
+  }
+}

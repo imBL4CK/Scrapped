@@ -48,6 +48,20 @@
     {
       "type": "custommachinery:item",
       "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT"
+      },
+      "id": "sliver_slot",
+      "mode": "input",
+      "capacity": 64
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
         "TOP": "OUTPUT",
         "BOTTOM": "OUTPUT",
         "FRONT": "OUTPUT",
@@ -83,6 +97,12 @@
       "y": 4
     },
     {
+      "type": "custommachinery:slot",
+      "id": "sliver_slot",
+      "x": 18,
+      "y": 4
+    },
+    {
       "type": "custommachinery:energy",
       "texture_filled": {
         "texture": "scrapped:textures/gui/widgets/energy_icon_filled.png"
@@ -90,12 +110,12 @@
       "texture_empty": {
         "texture": "scrapped:textures/gui/widgets/energy_icon_empty.png"
       },
-      "x": 0,
+      "x": 9,
       "y": 26
     },
     {
       "type": "custommachinery:progress",
-      "x": 22,
+      "x": 40,
       "y": 6
     },
     {
@@ -104,7 +124,7 @@
       "texture": {
         "texture": "scrapped:textures/gui/widgets/big_slot.png"
       },
-      "x": 48,
+      "x": 66,
       "y": 0
     },
     {
@@ -113,7 +133,7 @@
       "texture": {
         "texture": "custommachinery:textures/gui/base_slot.png"
       },
-      "x": 52,
+      "x": 70,
       "y": 28
     }
   ]

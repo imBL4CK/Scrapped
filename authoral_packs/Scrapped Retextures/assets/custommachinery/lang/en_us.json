@@ -1,0 +1,12 @@
+{
+  "custommachinery.upgrade.tooltip": "§fHold §eShift§r §ffor Details",
+
+  "custommachinery.configuration_card.copy": "§f└ §eShift-Right-Click§r §don a machine §fto copy the configuration.",
+  "custommachinery.configuration_card.paste": "§f└ §eRight-Click§r §don a machine §fwith a copied configuration to paste it.",
+  "custommachinery.configuration_card.reset": "§f└ §eShift-Right-Click§r §din the air §fto clear the configuration.",
+  "custommachinery.configuration_card.configured": "⚓ §6Configured to:§r %s\n",
+  "custommachinery.configuration_card.copied": "§dCopied configuration §ffrom %s",
+  "custommachinery.configuration_card.pasted": "§dPasted configuration §fto %s",
+  "custommachinery.configuration_card.cleared": "§dConfiguration cleared§r",
+  "custommachinery.configuration_card.different_machine": "§cThis card is configured to a different machine§r"
+}

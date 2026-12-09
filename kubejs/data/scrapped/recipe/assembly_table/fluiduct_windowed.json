@@ -4,7 +4,7 @@
     "ingredients": [
       {
         "ingredient": {
-          "tag": "c:plates/copper"
+          "tag": "c:ingots/bronze"
         },
         "count": 2
       },
