@@ -38,6 +38,8 @@
     "info.scrapped.quartz_sliver.0": "A quartz piece that can be used as a receptacle for some aspect, §dbecoming a spirit§r. \n\n└ Can collect spirits by §eright-click§r while §aRift Staff§r are in your main-hand",
     "info.scrapped.angel_ring.0": "A mystical ring that grants the wearer the §dability to fly§r.\n\n└ Can be equipped in the §9chest slot§r.\n└ Requires only §a32 RP to fly §e(Modpack change).",
     "info.scrapped.lunchbox.0": "A portable container for storing food. §dCan hold up to 9 stacks§r.\n\n└ Press §eLeft-Click§r to open or close.\n└ Press §eRight-Click§r to Cycle the food or eat.",
+    "info.scrapped.assembly_table.0": "§eIt is a workstation that produces items with high precision§r.\n\n└ It does not use redstone-flux, but it §drequires nearby laser injectors§r.\n└ To craft the item, place the ingredients into the inventory §9on the left§r and click on the preview of the result §aon the right§r.",
+    "info.scrapped.laser_injector.0": "§eLaser Injector is a block that provides power to the Assembly Table§r.\n\n└ It §9requires redstone-flux§r to inject power.\n└ To use it, simply §dplace it next to the Assembly Table§r.\n",
 
     "index.scrapped.withered_tear_and_hex_sigil.0": "Obtained by killing the Wither boss.",
     "index.scrapped.quartz_sliver.0": "A quartz piece that can be used as a receptacle for some aspect, becoming a spirit. \n\nCan collect spirits by right-click while Rift Staff are in your main-hand",

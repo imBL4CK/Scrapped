@@ -1,4 +1,57 @@
 {
+  "singleplayer-v2:9352973e-040a-4f53-afe1-5f90f073412f:82de6366-3ae5-4e06-9ec3-f36aa8b784be": {
+    "latestDeathPoint": {
+      "dimension": "minecraft:the_nether",
+      "x": -35.38995750847288,
+      "y": 51.0,
+      "z": -70.76023855925374,
+      "gameTime": 973358
+    },
+    "oldDeathPoints": [
+      {
+        "dimension": "minecraft:overworld",
+        "x": -35.4706697015858,
+        "y": 134.0,
+        "z": -24.596124627258874,
+        "gameTime": 970020
+      },
+      {
+        "dimension": "minecraft:overworld",
+        "x": -31.99732164636758,
+        "y": 142.49908874328614,
+        "z": -37.51277715743773,
+        "gameTime": 969246
+      },
+      {
+        "dimension": "minecraft:overworld",
+        "x": -43.69999998807907,
+        "y": 134.0,
+        "z": -25.69999998807907,
+        "gameTime": 968167
+      },
+      {
+        "dimension": "minecraft:the_nether",
+        "x": -25.073454623960732,
+        "y": 25.124494367829417,
+        "z": -6.833738814110825,
+        "gameTime": 967237
+      },
+      {
+        "dimension": "minecraft:the_nether",
+        "x": -67.30000001192093,
+        "y": 59.0,
+        "z": 27.30000001192093,
+        "gameTime": 963512
+      },
+      {
+        "dimension": "minecraft:the_nether",
+        "x": -96.89376860868244,
+        "y": 61.0,
+        "z": 1.385020231987512,
+        "gameTime": 945048
+      }
+    ]
+  },
   "singleplayer-v2:4be77fbb-420a-47fd-a98a-ce69c2bd860a:82de6366-3ae5-4e06-9ec3-f36aa8b784be": {
     "latestDeathPoint": {
       "dimension": "minecraft:overworld",

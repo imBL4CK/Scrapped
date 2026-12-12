@@ -1,4 +1,13 @@
 StartupEvents.registry("block", (e) => {
+    e.create("scrapped:bedrock_rift")
+        .randomTick((tick) => global.buddingOsmium(tick))
+        .tagBoth("c:bedrock")
+        .soundType("stone")
+        .hardness(3)
+        .resistance(3600000)
+        .mapColor(11)
+        .unbreakable()
+
     e.create("scrapped:tin_ore")
         .tagBoth("minecraft:mineable/pickaxe")
         .tagBoth("minecraft:needs_iron_stone")
@@ -42,6 +51,17 @@ StartupEvents.registry("block", (e) => {
         .hardness(5)
         .resistance(6)
         .mapColor(56)
+
+    e.create("scrapped:osmium_block")
+        .tagBoth("minecraft:mineable/pickaxe")
+        .tagBoth("minecraft:needs_iron_stone")
+        .tagBoth("c:storage_blocks")
+        .tagBoth("c:storage_blocks/osmium")
+        .requiresTool(true)
+        .soundType("metal")
+        .hardness(5)
+        .resistance(6)
+        .mapColor(23)
 
     e.create("scrapped:redstone_energy_cell_frame")
         .tagBoth("minecraft:mineable/pickaxe")

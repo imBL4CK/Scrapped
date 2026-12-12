@@ -15,7 +15,8 @@ ItemEvents.modifyTooltips((e) => {
       "scrapped:rift_staff",
       "scrapped:quartz_sliver",
       "omni_util:angel_ring",
-      "supplementaries:lunch_basket"
+      "supplementaries:lunch_basket",
+      "assemblytable:assembly_table"
     ],
     { shift: false },
     (info) => {
@@ -63,5 +64,11 @@ ItemEvents.modifyTooltips((e) => {
   });
   e.modify("supplementaries:lunch_basket", { shift: true }, (info) => {
     info.insert(1, Text.translate("info.scrapped.lunchbox.0"));
+  });
+  e.modify("assemblytable:assembly_table", { shift: true }, (info) => {
+    info.insert(1, Text.translate("info.scrapped.assembly_table.0"));
+  });
+  e.modify("assemblytable:laser_basic", { shift: true }, (info) => {
+    info.insert(1, Text.translate("info.scrapped.laser_injector.0"));
   });
 });

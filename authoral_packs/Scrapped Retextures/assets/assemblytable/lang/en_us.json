@@ -1,4 +1,4 @@
 {
-  "block.assemblytable.laser_basic": "Assembly Laser",
-  "block.assemblytable.laser_basic_warmup": "Assembly Laser (Warmup)"
+  "block.assemblytable.laser_basic": "Laser Injector",
+  "tooltip.assemblytable.hold_shift": "§fHold §eShift§f for Details"
 }

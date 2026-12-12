@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "scrapped:osmium_cluster"
+  },
+  "result": {
+    "id": "scrapped:osmium_ingot"
+  }
+}

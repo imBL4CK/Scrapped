@@ -1,0 +1,28 @@
+{
+	"enabled": true,
+	"maxTrailCount": 3,
+	"trailChance": 10,
+	"contrailLength": 20,
+	"altitude": 10500,
+	"altitudeVariation": 1000,
+	"cruiseSpeed": 240,
+	"speedVariation": 20,
+	"aircraftSize": 60,
+	"visualScale": 175,
+	"trailWidth": 100,
+	"minEngineCount": 1,
+	"maxEngineCount": 4,
+	"tailSpread": 10,
+	"realisticSmoke": true,
+	"showAircraft": false,
+	"sunsetTint": true,
+	"horizonHaze": true,
+	"hideInRain": true,
+	"elytraTrails": true,
+	"elytraTrailDuration": 4,
+	"elytraMinSpeed": 25,
+	"colouredElytraTrails": true,
+	"dimensions": [
+		"minecraft:overworld"
+	]
+}
